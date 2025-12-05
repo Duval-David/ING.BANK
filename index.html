@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ING France - Connexion sécurisée</title>
+    <meta name="description" content="Accédez à votre banque en ligne ING France">
+    <meta name="keywords" content="ING, banque en ligne, connexion, Belgium">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --ing-orange: #FF6200;
+            --ing-dark: #1C1C1C;
+            --ing-gray: #767676;
+            --ing-light-gray: #F4F4F4;
+        }
+    }
+
+    @layer utilities {
+        .language-selector {
+            @apply absolute top-4 right-6;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'ING Me', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: white;
+        }
+    }
+
+    @layer components {
+        .ing-btn-primary {
+            @apply bg-[var(--ing-orange)] text-white px-8 py-3 rounded font-semibold hover:bg-orange-700 transition-colors;
+        }
+        
+        .ing-input {
+            @apply w-full border-2 border-gray-300 rounded px-4 py-3 focus:border-[var(--ing-orange)] focus:outline-none;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
